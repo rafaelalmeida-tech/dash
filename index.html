@@ -605,6 +605,54 @@ body.dark-mode .footer-note { color: var(--muted); }
 body.dark-mode input[type="date"] { color-scheme: dark; }
 
 </style>
+
+<style>
+#rubiaLaunch{position:fixed;z-index:1000;bottom:22px;right:22px;border:0;display:inline-flex;gap:9px;align-items:center;padding:14px 19px;border-radius:16px;background:#6242b7;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;box-shadow:0 7px 24px #25165645}
+#rubiaLaunch:hover{background:#4c309a}
+#rubiaPanel{--rb-bg:#fff;--rb-text:#232033;--rb-muted:#69647a;--rb-border:#e6e1ed;--rb-soft:#f2eff8;--rb-warning:#fff4dd;--rb-warning-text:#76500e;position:fixed;z-index:1001;right:22px;bottom:84px;width:min(440px,calc(100vw - 44px));height:min(670px,calc(100dvh - 110px));display:flex;flex-direction:column;background:var(--rb-bg);color:var(--rb-text);border:1px solid var(--rb-border);border-radius:19px;box-shadow:0 14px 46px #21143244;overflow:hidden;font:13px/1.45 Inter,system-ui,sans-serif;text-align:left}
+body.dark-mode #rubiaPanel{--rb-bg:#282334;--rb-text:#f4efff;--rb-muted:#bdb3cf;--rb-border:#474055;--rb-soft:#343044;--rb-warning:#42341d;--rb-warning-text:#ffe5b7}
+#rubiaPanel [hidden],#rubiaPanel[hidden]{display:none!important}
+#rubiaPanel .rb-head{display:flex;align-items:center;gap:10px;background:#493676;color:#fff;padding:12px 14px;flex-shrink:0}
+#rubiaPanel .rb-logo{display:grid;place-items:center;width:33px;height:33px;border-radius:10px;background:#ffffff20;font-size:17px;font-weight:800}
+#rubiaPanel .rb-heading{flex:1;min-width:0}
+#rubiaPanel .rb-heading strong{display:block;font-size:16px;line-height:1.2}
+#rubiaPanel .rb-account{font-size:10px;overflow-wrap:anywhere;margin-top:3px;color:#e8e2f5}
+#rubiaPanel .rb-badge{font-size:10px;background:#fff2;color:white;padding:4px 7px;border-radius:9px;white-space:nowrap}
+#rubiaPanel .rb-close{background:#fff2;border:1px solid #fff3;color:#fff;padding:2px 9px;font-size:21px;line-height:1.3}
+#rubiaPanel button{font:inherit;cursor:pointer;border:1px solid var(--rb-border);border-radius:9px;background:var(--rb-bg);color:var(--rb-text);padding:8px 11px}
+#rubiaPanel button:disabled{opacity:.5;cursor:not-allowed}
+#rubiaPanel .rb-primary{background:#6242b7;border-color:#6242b7;color:white;font-weight:650}
+#rubiaPanel button:focus-visible,#rubiaPanel textarea:focus-visible,#rubiaPanel a:focus-visible,#rubiaLaunch:focus-visible{outline:3px solid #ad95ff;outline-offset:2px}
+#rubiaPanel .rb-notice{background:var(--rb-warning);color:var(--rb-warning-text);padding:9px 12px;font-size:11px;flex-shrink:0}
+#rubiaPanel .rb-auth{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;border-bottom:1px solid var(--rb-border);flex-shrink:0}
+#rubiaPanel .rb-auth button{font-size:12px}
+#rubiaPanel .rb-status{color:var(--rb-muted);font-size:11px;flex:1;min-width:80px}
+#rubiaPanel .rb-log{flex:1;min-height:0;overflow:auto;padding:13px;display:flex;flex-direction:column;gap:9px;overscroll-behavior:contain}
+#rubiaPanel .rb-log>*{flex-shrink:0}
+#rubiaPanel .rb-message{align-self:flex-start;max-width:96%;padding:10px 12px;background:var(--rb-soft);border-radius:4px 12px 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+#rubiaPanel .rb-message.rb-user{align-self:flex-end;color:white;background:#6242b7;border-radius:12px 4px 12px 12px}
+#rubiaPanel .rb-message.rb-error{border:1px solid #d76c64}
+#rubiaPanel .rb-tablewrap{width:100%;max-width:100%;overflow-x:auto;border:1px solid var(--rb-border);border-radius:10px}
+#rubiaPanel table{border-collapse:collapse;width:100%;table-layout:auto;margin:0;font-size:11px;background:var(--rb-bg);color:var(--rb-text)}
+#rubiaPanel th,#rubiaPanel td{padding:8px 7px;text-align:left;white-space:nowrap;max-width:none;border-bottom:1px solid var(--rb-border);color:var(--rb-text)}
+#rubiaPanel th{background:var(--rb-soft);font-weight:650}
+#rubiaPanel .rb-proposal{border:1px solid var(--rb-border);border-radius:12px;padding:12px;background:var(--rb-bg);overflow-wrap:anywhere}
+#rubiaPanel .rb-proposal h3{font-size:14px;margin:0 0 7px}
+#rubiaPanel .rb-comparison{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:9px 0}
+#rubiaPanel .rb-value{min-width:0;background:var(--rb-soft);padding:8px;border-radius:8px}
+#rubiaPanel .rb-value small{display:block;color:var(--rb-muted);font-size:11px;margin-bottom:3px}
+#rubiaPanel .rb-actions,#rubiaPanel .rb-examples{display:flex;flex-wrap:wrap;gap:6px}
+#rubiaPanel .rb-examples{padding:0 12px 9px;flex-shrink:0}
+#rubiaPanel .rb-examples button{font-size:11px;padding:5px 8px}
+#rubiaPanel .rb-footer{padding:10px 12px;border-top:1px solid var(--rb-border);flex-shrink:0}
+#rubiaPanel form{display:flex;gap:7px;align-items:flex-end}
+#rubiaPanel textarea{font:inherit;min-width:0;width:100%;min-height:41px;max-height:100px;resize:vertical;border-radius:10px;background:var(--rb-bg);color:var(--rb-text);border:1px solid var(--rb-border);padding:9px}
+#rubiaPanel .rb-links{display:flex;flex-wrap:wrap;gap:5px 14px;justify-content:space-between;margin-top:9px;font-size:11px}
+#rubiaPanel a{color:#6242b7;text-decoration:underline;font-weight:600}
+body.dark-mode #rubiaPanel a{color:#c7b5ff}
+@media(max-width:600px){#rubiaLaunch{right:14px;bottom:14px}#rubiaPanel{right:8px;bottom:74px;width:calc(100vw - 16px);height:calc(100dvh - 90px);border-radius:14px}}
+</style>
+
 </head>
 
 <body>
@@ -623,6 +671,7 @@ body.dark-mode input[type="date"] { color-scheme: dark; }
         Última atualização:
         <strong id="lastUpdate">--</strong>
     </div>
+    <button id="rbDashboardLogin" class="theme-toggle" type="button">Conectar conta GIC</button>
     <button id="themeToggle" class="theme-toggle" type="button" aria-label="Alternar modo escuro">
         <span id="themeIcon">☾</span>
         <span id="themeText">Dark mode</span>
@@ -790,18 +839,7 @@ themeToggle.addEventListener("click", () => {
     aplicarTema(document.body.classList.contains("dark-mode") ? "light" : "dark");
 });
 
-/* GOOGLE SHEETS */
-
-const SHEET_ID =
-    "1iSwOxzOYCBXmseLHC3C9QHnsNZU6rps4BUX4_ecFu-U";
-
-const SHEET_NAME =
-    "dashboard";
-
-const API_URL =
-    `https://opensheet.elk.sh/${SHEET_ID}/${SHEET_NAME}`;
-
-/* DADOS */
+/* DADOS (recebidos apenas da API autenticada da RubIA) */
 
 let todosClientes = [];
 let clientesFiltrados = [];
@@ -1399,52 +1437,23 @@ function limparFiltros() {
     aplicarFiltros();
 }
 
-/* CARREGAMENTO */
-
-async function carregarPlanilha() {
-    try {
-        const response =
-            await fetch(API_URL, {
-                cache: "no-store"
-            });
-
-        if (!response.ok) {
-            throw new Error(
-                `Erro HTTP: ${response.status}`
-            );
-        }
-
-        const dadosRecebidos =
-            await response.json();
-
-        if (!Array.isArray(dadosRecebidos)) {
-            throw new Error(
-                "A resposta da planilha não está no formato esperado."
-            );
-        }
-
-        todosClientes = dadosRecebidos;
-
-        preencherFiltros();
-        aplicarFiltros();
-        atualizarHorario();
-    } catch (error) {
-        console.error(
-            "Erro ao carregar planilha:",
-            error
-        );
-
-        elementos.tabela.innerHTML = `
-            <tr>
-                <td colspan="6" class="error">
-                    Erro ao carregar os dados da planilha.
-                </td>
-            </tr>
-        `;
-
-        elementos.contadorResultados.textContent =
-            "Erro no carregamento";
-    }
+/* CARREGAMENTO: somente via sessão Google e Apps Script */
+function receberDadosProtegidos(dadosRecebidos) {
+    if(!Array.isArray(dadosRecebidos))throw new Error("Dados do dashboard inválidos.");
+    todosClientes=dadosRecebidos;
+    preencherFiltros();
+    aplicarFiltros();
+    atualizarHorario();
+}
+function limparDadosProtegidos(texto="Conecte sua conta Google para consultar o dashboard.") {
+    todosClientes=[];
+    clientesFiltrados=[];
+    limparFiltros();
+    elementos.tabela.replaceChildren();
+    const row=document.createElement('tr'), cell=document.createElement('td');
+    cell.colSpan=6;cell.className='empty';cell.textContent=texto;row.append(cell);elementos.tabela.append(row);
+    elementos.contadorResultados.textContent="Acesso reservado";
+    elementos.lastUpdate.textContent="Aguardando autenticação";
 }
 
 /* EVENTOS */
@@ -1475,84 +1484,223 @@ elementos.limparFiltros.addEventListener(
 );
 
 /* INICIAR */
-
-carregarPlanilha();
-
-setInterval(
-    carregarPlanilha,
-    30000
-);
+limparDadosProtegidos();
 </script>
-<style>
-#rubiaBotao {
-    position: fixed;
-    bottom: 22px;
-    right: 22px;
-    z-index: 9999;
-    background: #6242b7;
-    color: white;
-    padding: 15px 22px;
-    border: none;
-    border-radius: 16px;
-    cursor: pointer;
-    font-size: 16px;
-    font-weight: bold;
-}
 
-#rubiaPainel {
-    position: fixed;
-    bottom: 85px;
-    right: 22px;
-    width: min(440px, calc(100vw - 44px));
-    height: min(620px, calc(100vh - 110px));
-    background: white;
-    border-radius: 16px;
-    box-shadow: 0 5px 25px #0004;
-    overflow: hidden;
-    z-index: 9999;
-}
 
-#rubiaPainel iframe {
-    width: 100%;
-    height: calc(100% - 45px);
-    border: none;
-}
-</style>
-
-<button id="rubiaBotao">🤖 RubIA</button>
-
-<div id="rubiaPainel" style="display:none;">
-    <div style="padding:12px;background:#6242b7;color:white;">
-        RubIA | Teste
-        <button id="rubiaFechar" style="float:right;">✕</button>
-        <a id="rubiaLink" target="_blank" rel="noopener"
-           style="color:white;float:right;margin-right:10px;">
-            Nova aba
-        </a>
+<!-- RubIA: cliente OAuth, consulta e confirmação no Apps Script. Planilha de produção com acesso autenticado. -->
+<button type="button" id="rubiaLaunch" aria-controls="rubiaPanel" aria-expanded="false">✦ RubIA · Assistente</button>
+<aside id="rubiaPanel" aria-label="Assistente RubIA" hidden>
+  <div class="rb-head">
+    <span class="rb-logo" aria-hidden="true">R</span>
+    <div class="rb-heading"><strong>RubIA</strong><div id="rbAccount" class="rb-account">Conta Google não conectada</div></div>
+    <span class="rb-badge">PRODUÇÃO</span>
+    <button type="button" id="rbClose" class="rb-close" aria-label="Fechar chat">×</button>
+  </div>
+  <div class="rb-notice">Dados de produção. O Gemini recebe somente frases genéricas; os nomes, valores e comandos completos ficam no Apps Script. Confira antes de confirmar.</div>
+  <div class="rb-auth">
+    <button type="button" id="rbLogin" class="rb-primary" disabled>Conectar conta Google</button>
+    <button type="button" id="rbLogout" hidden>Desconectar</button>
+    <span id="rbStatus" class="rb-status" role="status">Carregando autenticação…</span>
+  </div>
+  <div class="rb-log" id="rbLog" role="log" aria-label="Conversa RubIA" aria-live="polite"></div>
+  <div class="rb-examples" aria-label="Exemplos">
+    <button type="button" data-rb-example="Liste os clientes" disabled>Listar clientes</button>
+    <button type="button" data-rb-example="Clientes abaixo da versão RUB 26" disabled>Abaixo da versão 26</button>
+    <button type="button" data-rb-fill="Atualize a versão Client Web de NOME para WEB 2.0.24" disabled>Modelo de atualização</button>
+  </div>
+  <div class="rb-footer">
+    <form id="rbForm">
+      <textarea id="rbInput" aria-label="Mensagem para RubIA" placeholder="Digite um comando…" rows="1" maxlength="500" required disabled></textarea>
+      <button type="submit" id="rbSend" class="rb-primary" disabled>Enviar</button>
+    </form>
+    <div class="rb-links">
+      <a id="rbSheet" target="_blank" rel="noopener noreferrer" hidden>Abrir planilha de produção</a>
+      
     </div>
-    <iframe id="rubiaFrame" title="Chat RubIA"></iframe>
-</div>
-
+  </div>
+</aside>
 <script>
-const rubiaUrl =
-"https://script.google.com/a/macros/gicbrasil.com/s/AKfycbx4wpsJ42a25VTd9Zqx25vLP7PHds6XQV4SFm0c5rPEH2RN-RChPlo7dBPS2aJgIyZKiQ/exec";
-
-document.getElementById("rubiaLink").href = rubiaUrl;
-
-document.getElementById("rubiaBotao").onclick = function() {
-    document.getElementById("rubiaPainel").style.display = "block";
-
-    const frame = document.getElementById("rubiaFrame");
-    if (!frame.getAttribute("src")) {
-        frame.src = rubiaUrl + "?embed=1";
+(() => {
+  "use strict";
+  const CLIENT_ID = "678018846037-fbmerb1ubtbpgkg3spm4fibpm9j72o6t.apps.googleusercontent.com";
+  const DEPLOYMENT_ID = "AKfycbx4xyRweuBjYqI1u6MBAappL4Mo2XYDFflo6sXS7p1fvYEEUzahNSaRpSB8d516k2j7yw";
+  const SCOPES = ["https://www.googleapis.com/auth/spreadsheets", "https://www.googleapis.com/auth/script.external_request", "https://www.googleapis.com/auth/userinfo.email"];
+  const ENDPOINT = "https://script.googleapis.com/v1/scripts/" + encodeURIComponent(DEPLOYMENT_ID) + ":run";
+  const $ = id => document.getElementById(id);
+  const panel=$("rubiaPanel"), launch=$("rubiaLaunch"), log=$("rbLog"), input=$("rbInput"), send=$("rbSend"), login=$("rbLogin"), logout=$("rbLogout"), status=$("rbStatus"), account=$("rbAccount"), sheet=$("rbSheet");
+  const examples=[...panel.querySelectorAll("[data-rb-example], [data-rb-fill]")];
+  let tokenClient=null, token=null, expiresAt=0, expiryTimer=null, ready=false, busy=false, pending=null, refreshTimer=null, refreshing=false, writesEnabled=false, statusText="Carregando autenticação…";
+  const dashLogin=$("rbDashboardLogin");
+  const validToken=()=>!!token && expiresAt-Date.now()>360000;
+  function scroll(){log.scrollTop=log.scrollHeight}
+  function message(text,kind=""){
+    const element=document.createElement("div");
+    element.className="rb-message"+(kind?" rb-"+kind:"");
+    element.textContent=String(text||"");
+    log.append(element);scroll();
+  }
+  function sync(){
+    const canSend=ready&&validToken()&&!busy&&!pending;
+    input.disabled=send.disabled=!canSend;
+    examples.forEach(b=>b.disabled=!canSend);
+    login.hidden=ready&&validToken();
+    login.disabled=!tokenClient||busy;
+    logout.hidden=!token;
+    logout.disabled=busy;
+    status.textContent=busy?"Processando…":pending?"Aguardando confirmação":ready&&validToken()?(writesEnabled?"Conectado à produção":"Produção · somente consulta"):statusText;
+    dashLogin.textContent=ready&&validToken()?"Conta GIC conectada":"Conectar conta GIC";
+    if(pending) pending.buttons.forEach(b=>b.disabled=busy||!validToken());
+  }
+  function clearSession(){
+    token=null;expiresAt=0;ready=false;pending=null;writesEnabled=false;
+    clearInterval(refreshTimer);refreshTimer=null;limparDadosProtegidos();
+    clearTimeout(expiryTimer);expiryTimer=null;
+    account.textContent="Conta Google não conectada";
+    sheet.hidden=true;sheet.removeAttribute("href");input.value="";
+    log.replaceChildren();
+  }
+  function setOpen(open){
+    panel.hidden=!open;launch.setAttribute("aria-expanded",String(open));
+    if(open){$("rbClose").focus();scroll();}else launch.focus();
+  }
+  launch.addEventListener("click",()=>setOpen(panel.hidden));
+  dashLogin.addEventListener("click",()=>setOpen(true));
+  $("rbClose").addEventListener("click",()=>setOpen(false));
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden)setOpen(false)});
+  function expire(){
+    if(busy){expiryTimer=setTimeout(expire,1000);return}
+    clearSession();statusText="Sessão expirada. Conecte novamente.";
+    message("Sessão encerrada. Conecte sua conta novamente para continuar.");
+    sync();
+  }
+  async function rpc(fn,args=[]){
+    if(!validToken())throw new Error("Sessão expirada. Conecte novamente antes de enviar.");
+    if(!["getStatus","getDashboard","ask","confirm","cancel"].includes(fn))throw new Error("Operação não permitida.");
+    let response;
+    try{
+      response=await fetch(ENDPOINT,{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify({"function":fn,parameters:args,devMode:false}),cache:"no-store",credentials:"omit",redirect:"error",referrerPolicy:"no-referrer"});
+    }catch(e){throw new Error("Falha ao comunicar com a API. Verifique sua rede e a implantação. Se estava confirmando, confira a planilha antes de repetir.");}
+    let body;try{body=await response.json()}catch(e){throw new Error("A API devolveu uma resposta inválida (HTTP "+response.status+").")}
+    if(response.status===401){clearSession();statusText="Autorização expirada.";throw new Error("Conecte a conta Google novamente.")}
+    if(!response.ok)throw new Error("Apps Script API HTTP "+response.status+": "+(body.error?.message||"Verifique as permissões e a implantação executável.")+(fn==="confirm"?" Consulte a planilha antes de repetir.":""));
+    if(body.error){
+      const detail=body.error.details?.find(d=>typeof d.errorMessage==="string");
+      throw new Error(detail?.errorMessage||body.error.message||"Erro ao executar a função.");
     }
-};
-
-document.getElementById("rubiaFechar").onclick = function() {
-    document.getElementById("rubiaPainel").style.display = "none";
-};
+    if(body.done!==true||!body.response||!Object.hasOwn(body.response,"result"))throw new Error("Não foi possível verificar o resultado. Consulte a planilha antes de repetir uma confirmação.");
+    return body.response.result;
+  }
+  function renderTable(rows){
+    const wrap=document.createElement("div");wrap.className="rb-tablewrap";wrap.tabIndex=0;wrap.setAttribute("aria-label","Resultados da planilha de produção");
+    const table=document.createElement("table"), head=document.createElement("thead"), hr=document.createElement("tr");
+    ["Cliente","RUB","Client Web","Java","Data"].forEach(label=>{const th=document.createElement("th");th.scope="col";th.textContent=label;hr.append(th)});
+    head.append(hr);table.append(head);
+    const tbody=document.createElement("tbody");
+    rows.forEach(row=>{const tr=document.createElement("tr");["cliente","rub","web","java","data"].forEach(k=>{const td=document.createElement("td");td.textContent=String(row[k]??"—");tr.append(td)});tbody.append(tr)});
+    table.append(tbody);wrap.append(table);log.append(wrap);scroll();
+  }
+  function handle(result){
+    if(!result||typeof result!=="object")throw new Error("Resposta inesperada da RubIA.");
+    switch(result.kind){
+      case "rows":
+        message(result.text);
+        if(Array.isArray(result.rows)&&result.rows.length)renderTable(result.rows);else message("Nenhum resultado.");
+        break;
+      case "proposal":{
+        if(typeof result.id!=="string")throw new Error("Proposta inválida.");
+        const box=document.createElement("div");box.className="rb-proposal";
+        const title=document.createElement("h3");title.textContent="Confirme a alteração de PRODUÇÃO";
+        const who=document.createElement("div");who.textContent=String(result.client)+" · "+String(result.field);
+        const cmp=document.createElement("div");cmp.className="rb-comparison";
+        [["Valor atual",result.old],["Novo valor",result.value]].forEach(([label,val])=>{
+          const cell=document.createElement("div");cell.className="rb-value";
+          const small=document.createElement("small"),strong=document.createElement("strong");
+          small.textContent=label;strong.textContent=String(val??"—");cell.append(small,strong);cmp.append(cell);
+        });
+        const actions=document.createElement("div");actions.className="rb-actions";
+        const yes=document.createElement("button"),no=document.createElement("button");
+        yes.type=no.type="button";yes.className="rb-primary";yes.textContent="Confirmar atualização";no.textContent="Cancelar";
+        actions.append(yes,no);box.append(title,who,cmp,actions);log.append(box);
+        pending={id:result.id,buttons:[yes,no]};
+        async function resolve(fn){
+          if(!pending||busy||!ready||!validToken()||pending.id!==result.id)return;
+          pending=null;yes.disabled=no.disabled=true;busy=true;sync();
+          try{handle(await rpc(fn,[result.id]));if(fn==="confirm")await refreshDashboard();}catch(e){message(e.message,"error");}finally{busy=false;sync()}
+        }
+        yes.addEventListener("click",()=>resolve("confirm"));no.addEventListener("click",()=>resolve("cancel"));
+        scroll();break;
+      }
+      case "message":message(result.text||"Solicitação concluída.");break;
+      default:throw new Error("Tipo de resposta desconhecido.");
+    }
+  }
+  async function refreshDashboard(){
+    if(refreshing||!ready||!validToken())return;
+    refreshing=true;
+    const startedToken=token;
+    try {
+      const rows=await rpc("getDashboard");
+      if(ready&&token===startedToken)receberDadosProtegidos(rows);
+    } finally {refreshing=false;}
+  }
+  async function connect(response){
+    try{
+      if(!response||response.error||!response.access_token)throw new Error("Autorização não concluída: "+(response?.error_description||response?.error||"tente novamente."));
+      if(!google.accounts.oauth2.hasGrantedAllScopes(response,...SCOPES))throw new Error("As três permissões indicadas são necessárias para o piloto. Se não desejar autorizá-las, não prossiga.");
+      clearSession();
+      token=response.access_token;expiresAt=Date.now()+Number(response.expires_in)*1000;
+      if(!validToken())throw new Error("O Google não retornou uma sessão com tempo suficiente.");
+      expiryTimer=setTimeout(expire,Math.max(0,expiresAt-Date.now()-360000));
+      const info=await rpc("getStatus");
+      if(!info||info.mode!=="PRODUCAO"||typeof info.email!=="string"||!info.email.toLowerCase().endsWith("@gicbrasil.com"))throw new Error("Use uma conta corporativa autorizada e o ambiente de produção autorizado.");
+      writesEnabled=info.writesEnabled===true;
+      account.textContent=info.email;
+      if(typeof info.sheetUrl==="string"&&/^https:\/\/docs\.google\.com\/spreadsheets\/d\/[A-Za-z0-9_-]+(?:[/?#]|$)/.test(info.sheetUrl)){sheet.href=info.sheetUrl;sheet.hidden=false;}
+      ready=true;statusText="Conectado à produção";
+      await refreshDashboard();
+      refreshTimer=setInterval(()=>{if(!busy&&!pending&&ready&&validToken())refreshDashboard().catch(e=>message(e.message,"error"));},30000);
+      message("Olá! Posso consultar a planilha de produção. As alterações exigem liberação pelo administrador e confirmação explícita.");
+    }catch(e){clearSession();statusText="Não conectado.";message(e.message,"error");}
+    finally{busy=false;sync()}
+  }
+  login.addEventListener("click",()=>{
+    if(!tokenClient||busy)return;
+    busy=true;sync();
+    try{tokenClient.requestAccessToken({prompt:"select_account"});}
+    catch(e){busy=false;statusText="Não foi possível abrir a autorização.";message("Verifique se os pop-ups do Google estão permitidos.","error");sync();}
+  });
+  logout.addEventListener("click",()=>{
+    if(busy)return;clearSession();statusText="Desconectado.";message("Conecte a conta Google para utilizar a RubIA.");sync();
+  });
+  async function submit(value){
+    const command=String(value).trim();
+    if(!ready||!validToken()||busy||pending||command.length<2||command.length>500)return;
+    message(command,"user");input.value="";busy=true;sync();
+    try{handle(await rpc("ask",[command]));}catch(e){message(e.message,"error");}finally{busy=false;sync()}
+  }
+  $("rbForm").addEventListener("submit",e=>{e.preventDefault();submit(input.value)});
+  input.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();submit(input.value)}});
+  examples.forEach(b=>b.addEventListener("click",()=>{
+    if(b.dataset.rbFill){input.value=b.dataset.rbFill;input.focus();return}
+    submit(b.dataset.rbExample);
+  }));
+  message("Conecte sua conta corporativa para acessar o dashboard e a RubIA.");
+  function initGoogle(){
+    try{
+      tokenClient=google.accounts.oauth2.initTokenClient({client_id:CLIENT_ID,scope:SCOPES.join(" "),include_granted_scopes:false,hd:"gicbrasil.com",callback:connect,error_callback:err=>{
+        busy=false;statusText="Não conectado.";message(err?.type==="popup_failed_to_open"?"Permita a janela de autorização do Google.":"A janela de autorização foi fechada ou não foi concluída.","error");sync();
+      }});
+      statusText="Aguardando autorização.";
+    }catch(e){statusText="Não foi possível iniciar o OAuth.";message("Verifique a origem JavaScript autorizada no Google Cloud.","error")}
+    sync();
+  }
+  const gis=document.createElement("script");gis.src="https://accounts.google.com/gsi/client";gis.async=true;gis.defer=true;gis.onload=initGoogle;
+  gis.onerror=()=>{statusText="Google indisponível.";message("Não foi possível carregar a autenticação do Google. Atualize a página.","error");sync();};
+  document.head.append(gis);
+  sync();
+})();
 </script>
 
-    
 </body>
 </html>
