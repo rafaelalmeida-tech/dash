@@ -1483,6 +1483,76 @@ setInterval(
     30000
 );
 </script>
+<style>
+#rubiaBotao {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    z-index: 9999;
+    background: #6242b7;
+    color: white;
+    padding: 15px 22px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
 
+#rubiaPainel {
+    position: fixed;
+    bottom: 85px;
+    right: 22px;
+    width: min(440px, calc(100vw - 44px));
+    height: min(620px, calc(100vh - 110px));
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px #0004;
+    overflow: hidden;
+    z-index: 9999;
+}
+
+#rubiaPainel iframe {
+    width: 100%;
+    height: calc(100% - 45px);
+    border: none;
+}
+</style>
+
+<button id="rubiaBotao">🤖 RubIA</button>
+
+<div id="rubiaPainel" style="display:none;">
+    <div style="padding:12px;background:#6242b7;color:white;">
+        RubIA | Teste
+        <button id="rubiaFechar" style="float:right;">✕</button>
+        <a id="rubiaLink" target="_blank" rel="noopener"
+           style="color:white;float:right;margin-right:10px;">
+            Nova aba
+        </a>
+    </div>
+    <iframe id="rubiaFrame" title="Chat RubIA"></iframe>
+</div>
+
+<script>
+const rubiaUrl =
+"https://script.google.com/a/macros/gicbrasil.com/s/AKfycbx4wpsJ42a25VTd9Zqx25vLP7PHds6XQV4SFm0c5rPEH2RN-RChPlo7dBPS2aJgIyZKiQ/exec";
+
+document.getElementById("rubiaLink").href = rubiaUrl;
+
+document.getElementById("rubiaBotao").onclick = function() {
+    document.getElementById("rubiaPainel").style.display = "block";
+
+    const frame = document.getElementById("rubiaFrame");
+    if (!frame.getAttribute("src")) {
+        frame.src = rubiaUrl + "?embed=1";
+    }
+};
+
+document.getElementById("rubiaFechar").onclick = function() {
+    document.getElementById("rubiaPainel").style.display = "none";
+};
+</script>
+
+    
 </body>
 </html>
